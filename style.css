@@ -92,8 +92,9 @@ button:hover{
 
 /* Responsive styles */
 @media (max-width: 600px) {
+    
     .container {
-        width: 98vw;
+        width: 90vw;
         padding: 16px 4vw;
         min-width: unset;
         box-sizing: border-box;
